@@ -1,0 +1,49 @@
+﻿@model todoList.Models.todoItem
+
+<div class="header-banner text-center mb-5 bg-primary text-white py-4" style="border-bottom: 5px solid #dc3545;">
+    <h1 class="fw-bold text-uppercase fs-3 mb-2">Bài Tập Vận Dụng 2</h1>
+    <p class="lead fs-5 mb-0">Cập nhật thông tin tiến độ công việc</p>
+</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card p-4 shadow-sm my-4">
+                <h2 class="h3 fw-bold text-secondary mb-4 pb-2 border-bottom">Sửa công việc</h2>
+
+                <form asp-action="Edit" method="post">
+                    <input type="hidden" asp-for="Id" />
+
+                    <div class="mb-3 col-md-4">
+                        <label asp-for="Id" class="form-label text-muted fw-medium">Mã công việc</label>
+                        <input asp-for="Id" class="form-control bg-light" readonly disabled />
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Title" class="form-label text-muted fw-medium">Tên công việc</label>
+                        <input asp-for="Title" class="form-control" required />
+                        <span asp-validation-for="Title" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="form-check form-switch">
+                            <input asp-for="IsCompleted" class="form-check-input" type="checkbox" id="editTrangThai">
+                            <label asp-for="IsCompleted" class="form-check-label fw-medium" for="editTrangThai">Trạng thái hoàn thành</label>
+                        </div>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-warning text-dark fw-medium px-4 shadow-sm">Cập nhật (Sửa)</button>
+                        <a asp-action="Index" class="btn btn-light px-4 border">Quay trở lại</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

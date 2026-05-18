@@ -1,0 +1,49 @@
+﻿@model todoList.Models.todoItem
+
+<div class="header-banner text-center mb-5 bg-primary text-white py-4" style="border-bottom: 5px solid #dc3545;">
+    <h1 class="fw-bold text-uppercase fs-3 mb-2">Bài Tập Vận Dụng 2</h1>
+    <p class="lead fs-5 mb-0">Chi tiết công việc</p>
+</div>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card p-4 shadow-sm">
+                <h2 class="h3 fw-bold text-secondary mb-4 pb-2 border-bottom">Chi tiết công việc</h2>
+
+                <div class="row mb-3">
+                    <div class="col-sm-4 text-muted fw-medium">Mã công việc:</div>
+                    <div class="col-sm-8 fw-bold">@Model.Id</div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-4 text-muted fw-medium">Tên công việc:</div>
+                    <div class="col-sm-8">@Model.Title</div>
+                </div>
+
+                <div class="row mb-4">
+                    <div class="col-sm-4 text-muted fw-medium">Trạng thái:</div>
+                    <div class="col-sm-8">
+                        @if (Model.IsCompleted)
+                        {
+                            <span class="badge bg-success d-inline-flex align-items-center gap-1">
+                                Đã hoàn thành
+                            </span>
+                        }
+                        else
+                        {
+                            <span class="badge bg-secondary d-inline-flex align-items-center gap-1">
+                                Chưa hoàn thành
+                            </span>
+                        }
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2 border-top pt-3">
+                    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning text-dark fw-medium px-4 shadow-sm">Sửa đổi</a>
+                    <a asp-action="Index" class="btn btn-light px-4 border">Quay trở lại danh sách</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
