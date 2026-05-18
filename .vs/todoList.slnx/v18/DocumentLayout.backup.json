@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\views\\todo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\views\\todo\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\views\\todo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\views\\todo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\views\\todo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\views\\todo\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\views\\todo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\views\\todo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todolist\\todolist\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66CD2E5B-FDA8-42F6-86C0-B0A0D71E7C85}|todoList\\todoList.csproj|solutionrelative:todolist\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Details.cshtml",
+              "RelativeDocumentMoniker": "todoList\\Views\\Todo\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Details.cshtml",
+              "RelativeToolTip": "todoList\\Views\\Todo\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:49:29.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Program.cs",
+              "RelativeDocumentMoniker": "todoList\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Program.cs",
+              "RelativeToolTip": "todoList\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:35:35.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Edit.cshtml",
+              "RelativeDocumentMoniker": "todoList\\Views\\Todo\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Edit.cshtml",
+              "RelativeToolTip": "todoList\\Views\\Todo\\Edit.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:35:06.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Create.cshtml",
+              "RelativeDocumentMoniker": "todoList\\Views\\Todo\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Create.cshtml",
+              "RelativeToolTip": "todoList\\Views\\Todo\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:33:50.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Index.cshtml",
+              "RelativeDocumentMoniker": "todoList\\Views\\Todo\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Views\\Todo\\Index.cshtml",
+              "RelativeToolTip": "todoList\\Views\\Todo\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T08:32:47.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "todoList\\Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "todoList\\Controllers\\TodoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:30:26.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "todoList\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\todoList\\todoList\\Models\\TodoItem.cs",
+              "RelativeToolTip": "todoList\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T08:29:27.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
