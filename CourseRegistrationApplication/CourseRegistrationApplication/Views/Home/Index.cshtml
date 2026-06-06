@@ -1,0 +1,159 @@
+@model CourseRegistrationApplication.Models.CourseListViewModel
+@{
+    ViewData["Title"] = "Course Catalog";
+}
+
+<div class="catalog-header">
+    <div class="header-overlay"></div>
+    <div class="container header-content">
+        <h1 class="catalog-title">Explore Courses</h1>
+        <p class="catalog-subtitle">Expand your knowledge and master new skills with our top-rated academic courses.</p>
+        
+        <!-- Search Form (Requirement 8) -->
+        <form asp-action="Index" method="get" class="search-form-wrapper">
+            <div class="search-input-group">
+                <input type="text" name="search" value="@Model.SearchTerm" class="search-input" placeholder="Search by course name..." />
+                <button type="submit" class="search-btn">
+                    <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                    Search
+                </button>
+                @if (!string.IsNullOrEmpty(Model.SearchTerm))
+                {
+                    <a asp-action="Index" class="clear-btn">Clear</a>
+                }
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="container catalog-body">
+    @if (!Model.Courses.Any())
+    {
+        <div class="empty-state">
+            <div class="empty-icon">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+            </div>
+            <h3>No courses found</h3>
+            <p>We couldn't find any courses matching "@Model.SearchTerm". Try adjusting your search keywords.</p>
+            <a asp-action="Index" class="btn btn-outline">Show All Courses</a>
+        </div>
+    }
+    else
+    {
+        <div class="courses-grid">
+            @foreach (var course in Model.Courses)
+            {
+                <div class="course-card">
+                    <div class="course-image-wrapper">
+                        @if (!string.IsNullOrEmpty(course.Image))
+                        {
+                            <img src="~/images/@course.Image" alt="@course.Name" class="course-image" onerror="this.src='/images/placeholder.jpg'; this.onerror=null;" />
+                        }
+                        else
+                        {
+                            <div class="course-image-placeholder">
+                                <span class="placeholder-cat">@course.Category?.Name</span>
+                            </div>
+                        }
+                        <div class="category-badge">@course.Category?.Name</div>
+                    </div>
+                    <div class="course-content">
+                        <h3 class="course-name" title="@course.Name">@course.Name</h3>
+                        <div class="course-meta">
+                            <span class="meta-item lecturer">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                                </svg>
+                                @course.Lecturer
+                            </span>
+                            <span class="meta-item credits">
+                                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                                </svg>
+                                @course.Credits Credits
+                            </span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        @if (!User.Identity?.IsAuthenticated == true)
+                        {
+                            <!-- If not logged in, show login button (Requirement 4/5/6) -->
+                            <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="/courses" class="btn btn-primary btn-block">Login to Enroll</a>
+                        }
+                        else
+                        {
+                            if (User.IsInRole("STUDENT"))
+                            {
+                                if (Model.EnrolledCourseIds.Contains(course.Id))
+                                {
+                                    <!-- Already enrolled, show Cancel Enroll option (Requirement 6) -->
+                                    <form asp-controller="Enrollment" asp-action="Cancel" method="post" class="w-100">
+                                        <input type="hidden" name="courseId" value="@course.Id" />
+                                        <button type="submit" class="btn btn-danger btn-block">
+                                            <span class="btn-text">Enrolled</span>
+                                            <span class="btn-hover-text">Cancel Enrollment</span>
+                                        </button>
+                                    </form>
+                                }
+                                else
+                                {
+                                    <!-- Not enrolled, show Enroll option (Requirement 6) -->
+                                    <form asp-controller="Enrollment" asp-action="Enroll" method="post" class="w-100">
+                                        <input type="hidden" name="courseId" value="@course.Id" />
+                                        <button type="submit" class="btn btn-primary btn-block">Enroll Course</button>
+                                    </form>
+                                }
+                            }
+                            else if (User.IsInRole("ADMIN"))
+                            {
+                                <!-- Admin quick edit actions -->
+                                <div class="admin-actions-grid">
+                                    <a asp-controller="Admin" asp-action="Edit" asp-route-id="@course.Id" class="btn btn-outline btn-sm">Edit</a>
+                                    <a asp-controller="Admin" asp-action="Index" class="btn btn-outline btn-sm text-secondary">Manage</a>
+                                </div>
+                            }
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+
+        <!-- Pagination Controls (Requirement 1 - 0.5 points) -->
+        @if (Model.TotalPages > 1)
+        {
+            <div class="pagination-container">
+                <ul class="pagination">
+                    <li class="page-item @(Model.CurrentPage == 1 ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-search="@Model.SearchTerm" asp-route-page="@(Model.CurrentPage - 1)">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                            </svg>
+                        </a>
+                    </li>
+                    
+                    @for (int i = 1; i <= Model.TotalPages; i++)
+                    {
+                        <li class="page-item @(Model.CurrentPage == i ? "active" : "")">
+                            <a class="page-link" asp-action="Index" asp-route-search="@Model.SearchTerm" asp-route-page="@i">@i</a>
+                        </li>
+                    }
+
+                    <li class="page-item @(Model.CurrentPage == Model.TotalPages ? "disabled" : "")">
+                        <a class="page-link" asp-action="Index" asp-route-search="@Model.SearchTerm" asp-route-page="@(Model.CurrentPage + 1)">
+                            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" width="16" height="16" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+                <div class="pagination-info">
+                    Showing page @Model.CurrentPage of @Model.TotalPages (@Model.TotalItems total courses)
+                </div>
+            </div>
+        }
+    }
+</div>

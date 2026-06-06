@@ -1,0 +1,64 @@
+@model CourseRegistrationApplication.Models.Course
+@{
+    ViewData["Title"] = "Create Course";
+}
+
+<div class="admin-header">
+    <div class="container">
+        <h1 class="page-title">Create Course</h1>
+        <p class="page-subtitle">Add a new academic course to the system catalog.</p>
+    </div>
+</div>
+
+<div class="container admin-body">
+    <div class="card glass-card form-card">
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger validation-summary"></div>
+
+            <div class="form-group">
+                <label asp-for="Name" class="form-label">Course Name</label>
+                <input asp-for="Name" class="form-control" placeholder="e.g. Introduction to Programming" required />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label asp-for="Credits" class="form-label">Credits</label>
+                    <input asp-for="Credits" type="number" class="form-control" min="1" max="10" placeholder="1 - 10" required />
+                    <span asp-validation-for="Credits" class="text-danger"></span>
+                </div>
+                <div class="form-group col-md-6">
+                    <label asp-for="CategoryId" class="form-label">Category</label>
+                    <select asp-for="CategoryId" class="form-control" asp-items="ViewBag.CategoryId" required>
+                        <option value="">-- Select Category --</option>
+                    </select>
+                    <span asp-validation-for="CategoryId" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Lecturer" class="form-label">Lecturer Name</label>
+                <input asp-for="Lecturer" class="form-control" placeholder="e.g. Dr. John Smith" required />
+                <span asp-validation-for="Lecturer" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="imageFile" class="form-label">Course Banner Image</label>
+                <div class="custom-file-input-wrapper">
+                    <input type="file" name="imageFile" id="imageFile" class="form-control-file" accept=".jpg,.jpeg,.png" />
+                    <small class="form-text text-muted">Supported formats: JPG, JPEG, PNG only.</small>
+                    <span asp-validation-for="Image" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-actions-row">
+                <button type="submit" class="btn btn-primary">Create Course</button>
+                <a asp-action="Index" class="btn btn-outline">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

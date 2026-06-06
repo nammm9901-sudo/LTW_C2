@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\migrations\\20260606064634_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\migrations\\20260606064634_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\controllers\\enrollmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|c:\\users\\admin\\onedrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\courseregistrationapplication\\courseregistrationapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4CBF52D-F026-2282-0DE4-6951D59D3D2E}|CourseRegistrationApplication\\CourseRegistrationApplication.csproj|solutionrelative:courseregistrationapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:26:06.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnrollmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\EnrollmentController.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Controllers\\EnrollmentController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\EnrollmentController.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Controllers\\EnrollmentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:25:50.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:25:48.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAOsAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:25:41.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260606064634_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Migrations\\20260606064634_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Migrations\\20260606064634_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Migrations\\20260606064634_InitialCreate.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Migrations\\20260606064634_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:25:04.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Models\\Category.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T07:24:56.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Program.cs",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\Program.cs",
+              "RelativeToolTip": "CourseRegistrationApplication\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T06:58:17.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "CourseRegistrationApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\web\\CourseRegistrationApplication\\CourseRegistrationApplication\\appsettings.json",
+              "RelativeToolTip": "CourseRegistrationApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-06T06:47:52.445Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

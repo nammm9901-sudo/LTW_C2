@@ -1,0 +1,81 @@
+@model CourseRegistrationApplication.Models.Course
+@{
+    ViewData["Title"] = "Edit Course";
+}
+
+<div class="admin-header">
+    <div class="container">
+        <h1 class="page-title">Edit Course</h1>
+        <p class="page-subtitle">Modify the details of course: <strong>@Model.Name</strong></p>
+    </div>
+</div>
+
+<div class="container admin-body">
+    <div class="card glass-card form-card">
+        <form asp-action="Edit" method="post" enctype="multipart/form-data">
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" name="existingImage" value="@Model.Image" />
+            
+            <div asp-validation-summary="ModelOnly" class="text-danger validation-summary"></div>
+
+            <div class="form-group">
+                <label asp-for="Name" class="form-label">Course Name</label>
+                <input asp-for="Name" class="form-control" placeholder="e.g. Introduction to Programming" required />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label asp-for="Credits" class="form-label">Credits</label>
+                    <input asp-for="Credits" type="number" class="form-control" min="1" max="10" placeholder="1 - 10" required />
+                    <span asp-validation-for="Credits" class="text-danger"></span>
+                </div>
+                <div class="form-group col-md-6">
+                    <label asp-for="CategoryId" class="form-label">Category</label>
+                    <select asp-for="CategoryId" class="form-control" asp-items="ViewBag.CategoryId" required></select>
+                    <span asp-validation-for="CategoryId" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Lecturer" class="form-label">Lecturer Name</label>
+                <input asp-for="Lecturer" class="form-control" placeholder="e.g. Dr. John Smith" required />
+                <span asp-validation-for="Lecturer" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label class="form-label">Current Course Banner Image</label>
+                <div class="current-image-preview">
+                    @if (!string.IsNullOrEmpty(Model.Image))
+                    {
+                        <img src="~/images/@Model.Image" alt="@Model.Name" class="edit-preview-img" onerror="this.src='/images/placeholder.jpg'; this.onerror=null;" />
+                    }
+                    else
+                    {
+                        <div class="edit-preview-placeholder">
+                            <span>No image assigned.</span>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="imageFile" class="form-label">Replace Banner Image</label>
+                <div class="custom-file-input-wrapper">
+                    <input type="file" name="imageFile" id="imageFile" class="form-control-file" accept=".jpg,.jpeg,.png" />
+                    <small class="form-text text-muted">Leave blank to retain current image. Supported formats: JPG, JPEG, PNG.</small>
+                    <span asp-validation-for="Image" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="form-actions-row">
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+                <a asp-action="Index" class="btn btn-outline">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

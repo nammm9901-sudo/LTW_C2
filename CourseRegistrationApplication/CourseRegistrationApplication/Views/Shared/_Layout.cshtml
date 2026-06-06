@@ -1,0 +1,100 @@
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+@inject UserManager<IdentityUser> UserManager
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Course Registration</title>
+    
+    <!-- We will use our custom CSS system for premium design, avoiding bootstrap standard look -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar-custom">
+            <div class="container d-flex-between">
+                <a class="navbar-brand-custom" asp-controller="Home" asp-action="Index">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--secondary)">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+                    </svg>
+                    EduEnroll
+                </a>
+                
+                <div class="d-flex-between" style="gap: 20px;">
+                    <ul class="d-flex-between" style="list-style: none; margin: 0; padding: 0; gap: 10px;">
+                        <li>
+                            <a class="nav-link-custom @(ViewContext.RouteData.Values["controller"]?.ToString() == "Home" && ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")" asp-controller="Home" asp-action="Index">Catalog</a>
+                        </li>
+                        
+                        @if (SignInManager.IsSignedIn(User))
+                        {
+                            if (User.IsInRole("STUDENT"))
+                            {
+                                <li>
+                                    <a class="nav-link-custom @(ViewContext.RouteData.Values["controller"]?.ToString() == "Enrollment" && ViewContext.RouteData.Values["action"]?.ToString() == "MyCourses" ? "active" : "")" asp-controller="Enrollment" asp-action="MyCourses">My Courses</a>
+                                </li>
+                            }
+                            else if (User.IsInRole("ADMIN"))
+                            {
+                                <li>
+                                    <a class="nav-link-custom @(ViewContext.RouteData.Values["controller"]?.ToString() == "Admin" && ViewContext.RouteData.Values["action"]?.ToString() == "Dashboard" ? "active" : "")" asp-controller="Admin" asp-action="Dashboard">Dashboard</a>
+                                </li>
+                                <li>
+                                    <a class="nav-link-custom @(ViewContext.RouteData.Values["controller"]?.ToString() == "Admin" && ViewContext.RouteData.Values["action"]?.ToString() == "Index" ? "active" : "")" asp-controller="Admin" asp-action="Index">Manage Courses</a>
+                                </li>
+                            }
+                        }
+                    </ul>
+
+                    <div class="auth-nav-buttons">
+                        @if (SignInManager.IsSignedIn(User))
+                        {
+                            var user = await UserManager.GetUserAsync(User);
+                            var username = user?.UserName ?? User.Identity?.Name ?? "User";
+                            var displayInitials = username.Substring(0, Math.Min(2, username.Length)).ToUpper();
+
+                            <div class="user-profile-badge">
+                                <span class="user-avatar">@displayInitials</span>
+                                <span>@username</span>
+                            </div>
+
+                            <form asp-controller="Account" asp-action="Logout" method="post" style="margin: 0;">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-outline btn-sm">Log out</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <a asp-controller="Account" asp-action="Login" class="btn btn-outline btn-sm">Sign In</a>
+                            <a asp-controller="Account" asp-action="Register" class="btn btn-primary btn-sm">Register</a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" style="min-height: calc(100vh - 170px); padding-bottom: 40px;">
+        @RenderBody()
+    </main>
+
+    <footer class="footer-custom">
+        <div class="container footer-container">
+            <div>
+                &copy; 2026 - EduEnroll Course Registration System.
+            </div>
+            <div style="display: flex; gap: 15px;">
+                <span class="badge @(User.IsInRole("ADMIN") ? "badge-category" : "btn-outline")" style="font-size: 0.75rem;">
+                    Role: @(User.Identity?.IsAuthenticated == true ? (User.IsInRole("ADMIN") ? "ADMIN" : "STUDENT") : "GUEST")
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

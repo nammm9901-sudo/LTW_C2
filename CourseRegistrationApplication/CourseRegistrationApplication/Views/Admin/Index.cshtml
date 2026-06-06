@@ -1,0 +1,103 @@
+@model IEnumerable<CourseRegistrationApplication.Models.Course>
+@{
+    ViewData["Title"] = "Manage Courses";
+}
+
+<div class="admin-header">
+    <div class="container d-flex-between">
+        <div>
+            <h1 class="page-title">Manage Courses</h1>
+            <p class="page-subtitle">Configure, edit, and maintain university courses listing.</p>
+        </div>
+        <div>
+            <a asp-action="Create" class="btn btn-primary">
+                <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="16" height="16" style="margin-right: 6px;">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
+                </svg>
+                Create New Course
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="container admin-body">
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">
+            @TempData["SuccessMessage"]
+        </div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger">
+            @TempData["ErrorMessage"]
+        </div>
+    }
+
+    <div class="table-responsive card glass-card">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Credits</th>
+                    <th>Lecturer</th>
+                    <th style="width: 150px; text-align: center;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model == null || !Model.Any())
+                {
+                    <tr>
+                        <td colspan="6" class="text-center text-muted" style="padding: 40px 0;">
+                            No courses available. Click "Create New Course" to add one.
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var course in Model)
+                    {
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(course.Image))
+                                {
+                                    <img src="~/images/@course.Image" alt="@course.Name" class="table-img" onerror="this.src='/images/placeholder.jpg'; this.onerror=null;" />
+                                }
+                                else
+                                {
+                                    <div class="table-img-placeholder">
+                                        <span>N/A</span>
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                <div class="course-table-name">@course.Name</div>
+                            </td>
+                            <td>
+                                <span class="badge badge-category">@course.Category?.Name</span>
+                            </td>
+                            <td>
+                                <strong>@course.Credits</strong>
+                            </td>
+                            <td>
+                                @course.Lecturer
+                            </td>
+                            <td class="text-center">
+                                <div class="table-actions">
+                                    <a asp-action="Edit" asp-route-id="@course.Id" class="btn btn-sm btn-outline-info">Edit</a>
+                                    
+                                    <!-- Delete Form -->
+                                    <form asp-action="Delete" asp-route-id="@course.Id" method="post" style="display:inline;" onsubmit="return confirm('Are you sure you want to delete the course: @course.Name?');">
+                                        <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
